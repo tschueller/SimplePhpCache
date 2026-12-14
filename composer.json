@@ -6,8 +6,7 @@
     "license": "MIT",
     "authors": [
         {
-            "name": "Thorsten Schüller",
-            "email": "thorsten@schueller.me"
+            "name": "Thorsten Schüller"
         }
     ],
     "require": {
